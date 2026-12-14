@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html >
+<head>
+  <meta charset="UTF-8">
+  <title>City Hospital</title>
+  <style>
+    body { font-family: Arial; margin: 20px;background-color: rgb(199, 241, 241); }
+    header, section, footer { border: 1px solid black; padding: 10px; margin-bottom: 15px; }
+    nav a { margin-right: 10px; }
+    label { display: block; margin-top: 8px; }
+    input, select { margin-top: 3px; padding: 4px; }
+    input:focus, select:focus, button:focus, a:focus { outline: 2px solid red; }
+    button { margin-top: 10px; padding: 5px 10px; }
+  </style>
+</head>
+<body>
+
+  <a href="#main">Skip to content</a>
+
+  <header>
+    <h1>City Hospital</h1>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#doctors">Doctors</a>
+      <a href="#form">Appointment</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section id="services">
+      <h2>Services</h2>
+      <article>
+        <h3>Heart Care</h3>
+        <p>ECG and heart checkup.</p>
+      </article>
+      <article>
+        <h3>Bone Care</h3>
+        <p>Fracture and joint treatment.</p>
+      </article>
+    </section>
+
+    <section id="doctors">
+      <h2>Doctors</h2>
+      <article>
+        <h3>Dr. Rajesh</h3>
+        <p>Heart Doctor (10 AM - 1 PM)</p>
+      </article>
+      <article>
+        <h3>Dr. Priya</h3>
+        <p>Bone Doctor (2 PM - 5 PM)</p>
+      </article>
+    </section>
+
+    <section id="form">
+      <h2>Book Appointment</h2>
+      <form>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="phone">Phone:</label>
+        <input type="tel" id="phone" name="phone" required>
+
+        <label for="doc">Doctor:</label>
+        <select id="doc" name="doc" required>
+          <option value="">Select</option>
+          <option value="rajesh">Dr. Rajesh</option>
+          <option value="priya">Dr. Priya</option>
+        </select>
+
+        <label for="date">Date:</label>
+        <input type="date" id="date" name="date" required>
+
+        <br>
+        <button type="submit">Submit</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>City Hospital - Emergency: 108</p>
+  </footer>
+
+</body>
+</html>
